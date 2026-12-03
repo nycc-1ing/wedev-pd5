@@ -35,7 +35,7 @@ nav a:hover{
     transition:0.5s;
 }
 #banner{
-  background-color:blue;
+  background-color:rgb(255, 0, 0);
   color:white;
   padding:20px;
 }
